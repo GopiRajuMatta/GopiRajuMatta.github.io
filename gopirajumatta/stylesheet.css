@@ -45,6 +45,7 @@ strong, b {
   max-width: 860px;
   margin: 0 auto;
   padding: 40px 24px 100px 24px;
+  box-sizing: border-box;
 }
 
 /* Minimalist Top Navigation (Centered) */
@@ -198,6 +199,13 @@ h2 {
   transform: scale(1.02);
 }
 
+/* Touch screens have no hover: show the looping video directly */
+@media (hover: none) {
+  .teaser-box video {
+    opacity: 1;
+  }
+}
+
 /* Text-only teaser for papers without a figure */
 .teaser-box.teaser-placeholder {
   display: flex;
@@ -344,7 +352,7 @@ h2 {
   }
   .bio-photo-cell {
     display: block;
-    width: 100%;
+    width: 100% !important;
     text-align: center;
     margin-top: 24px;
   }

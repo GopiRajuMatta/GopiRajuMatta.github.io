@@ -33,16 +33,16 @@
             <!-- Name centered over the justified bio paragraphs -->
             <h1 class="name-title">Gopi Raju Matta</h1>
             <p>
-              I received my Ph.D. from the Computational Imaging Lab, Department of Electrical Engineering at <a href="https://www.iitm.ac.in/">IIT Madras</a>, where I was advised by <a href="https://www.ee.iitm.ac.in/kmitra/">Prof. Kaushik Mitra</a>. I received my B.Tech. in Electronics and Communication Engineering from RGUKT IIIT Nuzvid in 2015, and my M.Tech. from IIEST Shibpur in 2017.
+              I am a Postdoctoral Researcher in the Computational Imaging Lab, Department of Electrical Engineering at <a href="https://www.iitm.ac.in/">IIT Madras</a>, working with <a href="https://www.ee.iitm.ac.in/kmitra/">Prof. Kaushik Mitra</a>. I received my Ph.D. from the same lab in 2026 under his supervision, with a thesis on <strong>Resilient Radiance Fields</strong>. Before that, I received my B.Tech. in Electronics and Communication Engineering from RGUKT IIIT Nuzvid in 2015, and my M.Tech. from IIEST Shibpur in 2017.
             </p>
             <p>
-              My research lies at the intersection of computer vision, computational imaging, and computer graphics, with a focus on <strong>Neural Radiance Fields (NeRF)</strong> and <strong>3D Gaussian Splatting (3DGS)</strong>. I work on radiance field reconstruction and novel view synthesis under challenging conditions, such as lens flare and motion blur caused by camera shake, leveraging both traditional and event cameras to accurately track camera motion and recover crisp 3D scenes.
+              My research lies at the intersection of computer vision, computational imaging, and computer graphics. I build <strong>3D Gaussian Splatting (3DGS)</strong> and <strong>Neural Radiance Field (NeRF)</strong> methods that recover sharp, consistent 3D scenes from badly degraded captures: extreme motion blur from camera shake, event streams, sparse unposed thermal images, and binary single-photon measurements. I also work on removing lens and windshield flare, restoring color in underwater images, and fast, deterministic feature matching on the GPU.
             </p>
             <div class="bio-links">
               <a href="mailto:mattagopiraju@gmail.com">Email</a> &nbsp;/&nbsp;
               <a href="data/GopiRajuMatta.pdf">CV</a> &nbsp;/&nbsp;
               <a href="data/GopiRajuMatta-Bio.txt">Bio</a> &nbsp;/&nbsp;
-              <a href="https://scholar.google.com/citations?view_op=search_authors&mauthors=gopi+raju+matta&hl=en&oi=ao">Scholar</a> &nbsp;/&nbsp;
+              <a href="https://scholar.google.com/citations?user=5_XnFzgAAAAJ&hl=en">Scholar</a> &nbsp;/&nbsp;
               <a href="https://github.com/GopiRajuMatta">GitHub</a> &nbsp;/&nbsp;
               <a href="https://www.linkedin.com/in/gopi-raju-matta-1b5347105">LinkedIn</a>
             </div>
@@ -112,7 +112,12 @@
         <!-- ThermalSplat -->
         <tr class="pub-row">
           <td class="pub-teaser-cell">
-            <div class="teaser-box teaser-placeholder">ThermalSplat</div>
+            <div class="teaser-box">
+              <img src="images/thermalsplat_teaser.jpg" alt="ThermalSplat teaser: PhysIR versus ThermalSplat novel view" loading="lazy">
+              <video muted autoplay loop playsinline preload="metadata">
+                <source src="images/thermalsplat_teaser.mp4" type="video/mp4">
+              </video>
+            </div>
           </td>
           <td class="pub-info-cell">
             <a class="papertitle" href="https://arxiv.org/abs/2611.15435">ThermalSplat: Generalizable Pose-Free Gaussian Splatting for Sparse-View Thermal 3D Reconstruction</a>
@@ -125,6 +130,7 @@
             <div class="venue-wrapper">
               <span class="pub-badge">WACV 2027</span>
               <span class="pub-links">
+                <a href="https://prasanna030.github.io/ThermalSplat/">project page</a> /
                 <a href="https://arxiv.org/abs/2611.15435">arXiv</a>
               </span>
             </div>
@@ -136,7 +142,7 @@
         <tr class="pub-row">
           <td class="pub-teaser-cell">
             <div class="teaser-box">
-              <img src="images/combined_image.jpg" alt="PRISM3D teaser">
+              <img loading="lazy" src="images/combined_image.jpg" alt="PRISM3D teaser">
               <video muted autoplay loop playsinline>
                 <source src="images/GeMS_combined_websafe.mp4" type="video/mp4">
               </video>
@@ -166,7 +172,9 @@
         <!-- PySIFT -->
         <tr class="pub-row">
           <td class="pub-teaser-cell">
-            <div class="teaser-box teaser-placeholder">PySIFT</div>
+            <div class="teaser-box">
+              <img src="images/pysift_teaser.jpg" alt="PySIFT banner" loading="lazy">
+            </div>
           </td>
           <td class="pub-info-cell">
             <a class="papertitle" href="https://arxiv.org/abs/2605.17869">PySIFT: GPU-Resident Deterministic SIFT for Deep Learning Vision Pipelines</a>
@@ -213,7 +221,12 @@
         <!-- FlareGS -->
         <tr class="pub-row">
           <td class="pub-teaser-cell">
-            <div class="teaser-box teaser-placeholder">FlareGS</div>
+            <div class="teaser-box">
+              <img src="images/flaregs_teaser.jpg" alt="FlareGS teaser: flare-corrupted input versus restored video" loading="lazy">
+              <video muted autoplay loop playsinline preload="metadata">
+                <source src="images/flaregs_teaser.mp4" type="video/mp4">
+              </video>
+            </div>
           </td>
           <td class="pub-info-cell">
             <a class="papertitle" href="https://saisriteja.github.io/Flare4DGS">FlareGS: 4D Flare Removal using Gaussian Splatting for Urban Scenes</a>
@@ -239,7 +252,12 @@
         <!-- SPC to 3D -->
         <tr class="pub-row">
           <td class="pub-teaser-cell">
-            <div class="teaser-box teaser-placeholder">SPC to 3D</div>
+            <div class="teaser-box">
+              <img src="images/spc3d_teaser.jpg" alt="SPC to 3D teaser: binary SPC input versus rendered view" loading="lazy">
+              <video muted autoplay loop playsinline preload="metadata">
+                <source src="images/spc3d_teaser.mp4" type="video/mp4">
+              </video>
+            </div>
           </td>
           <td class="pub-info-cell">
             <a class="papertitle" href="https://arxiv.org/abs/2506.06890">SPC to 3D: Novel View Synthesis from Binary SPC via I2I translation</a>
@@ -251,6 +269,7 @@
             <div class="venue-wrapper">
               <span class="pub-badge">ICIP 2025</span>
               <span class="pub-links">
+                <a href="https://sumit171993.github.io/SPC-TO-3D/">project page</a> /
                 <a href="https://doi.org/10.1109/ICIP55913.2025.11084316">paper</a> /
                 <a href="https://arxiv.org/abs/2506.06890">arXiv</a>
               </span>
@@ -259,39 +278,11 @@
           </td>
         </tr>
 
-        <!-- GeMS -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img src="images/camellia.png" alt="GeMS teaser">
-              <video muted autoplay loop playsinline>
-                <source src="images/GEMS.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://arxiv.org/abs/2508.14682">GeMS: Efficient Gaussian Splatting for Extreme Motion Blur</a>
-            <div class="pub-authors">
-              <span class="author-me">Gopi Raju Matta</span>,
-              <a href="https://www.linkedin.com/in/reddypalli-trisha">Trisha Reddypalli</a>,
-              <a href="https://www.linkedin.com/in/divya-madhuri-4641b7132">Divya Madhuri Vemunuri</a>,
-              <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">arXiv 2025</span>
-              <span class="pub-links">
-                <a href="https://arxiv.org/abs/2508.14682">arXiv</a>
-              </span>
-            </div>
-            <p class="pub-desc">3D Gaussian Splatting directly from severely motion-blurred images, combining learned structure-from-motion, MCMC-based Gaussian initialization, and joint optimization of camera trajectories, with an event-based variant (GeMS-E).</p>
-          </td>
-        </tr>
-
         <!-- Paper 2: BeSplat -->
         <tr class="pub-row">
           <td class="pub-teaser-cell">
             <div class="teaser-box">
-              <img src="images/tanabata.png" alt="BeSplat teaser">
+              <img loading="lazy" src="images/tanabata.png" alt="BeSplat teaser">
               <video muted autoplay loop playsinline>
                 <source src="images/tanabata.mp4" type="video/mp4">
               </video>
@@ -308,7 +299,9 @@
               <span class="pub-badge">WACV Workshop 2025</span>
               <span class="pub-links">
                 <a href="https://gopirajumatta.github.io/BeSplat/">project page</a> /
-                <a href="https://arxiv.org/abs/2412.19370">arXiv</a>
+                <a href="https://openaccess.thecvf.com/content/WACV2025W/EVGEN/html/Matta_BeSplat_Gaussian_Splatting_from_a_Single_Blurry_Image_and_Event_WACVW_2025_paper.html">paper</a> /
+                <a href="https://arxiv.org/abs/2412.19370">arXiv</a> /
+                <a href="https://github.com/GopiRajuMatta/BeSplat">code</a>
               </span>
             </div>
             <p class="pub-desc">Sharp 3D scene reconstruction using a single motion-blurred image and high-temporal-resolution event streams via 3D Gaussian Splatting.</p>
@@ -319,7 +312,7 @@
         <tr class="pub-row">
           <td class="pub-teaser-cell">
             <div class="teaser-box">
-              <img src="images/flare_removal.png" alt="GN-FR teaser">
+              <img loading="lazy" src="images/flare_removal.png" alt="GN-FR teaser">
               <video muted autoplay loop playsinline>
                 <source src="images/flare_teaser.mp4" type="video/mp4">
               </video>
@@ -338,7 +331,8 @@
               <span class="pub-badge">BMVC 2024</span>
               <span class="pub-links">
                 <a href="https://bmvc2024.org/proceedings/659/">paper</a> /
-                <a href="https://arxiv.org/abs/2412.08200">arXiv</a>
+                <a href="https://arxiv.org/abs/2412.08200">arXiv</a> /
+                <a href="https://bmva-archive.org.uk/bmvc/2024/papers/Paper_659/video.mp4">video</a>
               </span>
             </div>
             <p class="pub-desc">Multi-view optical flare removal using generalizable NeRFs with unsupervised flare-occupancy masking and view-guided ray sampling.</p>
@@ -348,7 +342,12 @@
         <!-- Underwater Color Restoration -->
         <tr class="pub-row">
           <td class="pub-teaser-cell">
-            <div class="teaser-box teaser-placeholder">Underwater Color Restoration</div>
+            <div class="teaser-box">
+              <img src="images/underwater_teaser.jpg" alt="Underwater teaser: input versus color-restored image" loading="lazy">
+              <video muted autoplay loop playsinline preload="metadata">
+                <source src="images/underwater_teaser.mp4" type="video/mp4">
+              </video>
+            </div>
           </td>
           <td class="pub-info-cell">
             <a class="papertitle" href="https://doi.org/10.1145/3571600.3571630">Towards Realistic Underwater Dataset Generation and Color Restoration</a>

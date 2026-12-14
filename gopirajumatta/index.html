@@ -131,7 +131,7 @@
       <ul class="pubs">
         <!-- ThermalSplat -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/thermalsplat_a.jpg" data-b="images/cmp/thermalsplat_b.jpg" data-la="PhysIR" data-lb="Ours">
             <img src="images/thermalsplat_teaser.jpg" alt="ThermalSplat teaser: PhysIR versus ThermalSplat novel view" loading="lazy">
             <video muted autoplay loop playsinline preload="metadata">
               <source src="images/thermalsplat_teaser.mp4" type="video/mp4">
@@ -155,7 +155,7 @@
         </li>
         <!-- Paper 1: PRISM3D -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/prism3d_a.jpg" data-b="images/cmp/prism3d_b.jpg" data-la="Input" data-lb="Ours">
             <img loading="lazy" src="images/prism3d_teaser.jpg" alt="PRISM3D teaser: motion-blurred input versus PRISM3D render">
             <video muted autoplay loop playsinline>
               <source src="images/prism3d_teaser.mp4" type="video/mp4">
@@ -202,7 +202,7 @@
         </li>
         <!-- Nighttime Flare Removal -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/nightflare_a.jpg" data-b="images/cmp/nightflare_b.jpg" data-la="Input" data-lb="DEFRNet V3 (Our Best)">
             <img src="images/nightflare_teaser.jpg" alt="Nighttime flare removal teaser: flare-corrupted input versus DEFRNet V3 output (paper Fig. 6)" loading="lazy">
             <video muted autoplay loop playsinline preload="metadata">
               <source src="images/nightflare_teaser.mp4" type="video/mp4">
@@ -225,7 +225,7 @@
         </li>
         <!-- FlareGS -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/flaregs_a.jpg" data-b="images/cmp/flaregs_b.jpg" data-la="Input" data-lb="Restored">
             <img src="images/flaregs_teaser.jpg" alt="FlareGS teaser: flare-corrupted input versus restored video" loading="lazy">
             <video muted autoplay loop playsinline preload="metadata">
               <source src="images/flaregs_teaser.mp4" type="video/mp4">
@@ -251,7 +251,7 @@
         </li>
         <!-- SPC to 3D -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/spc3d_a.jpg" data-b="images/cmp/spc3d_b.jpg" data-la="Binary SPC" data-lb="Ours">
             <img src="images/spc3d_teaser.jpg" alt="SPC to 3D teaser: binary SPC input versus rendered view" loading="lazy">
             <video muted autoplay loop playsinline preload="metadata">
               <source src="images/spc3d_teaser.mp4" type="video/mp4">
@@ -275,7 +275,7 @@
         </li>
         <!-- Paper 2: BeSplat -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/besplat_a.jpg" data-b="images/cmp/besplat_b.jpg" data-la="Input" data-lb="Ours">
             <img loading="lazy" src="images/besplat_teaser.jpg" alt="BeSplat teaser: blurry input versus BeSplat render">
             <video muted autoplay loop playsinline>
               <source src="images/besplat_teaser.mp4" type="video/mp4">
@@ -300,7 +300,7 @@
         </li>
         <!-- Paper 3: GN-FR -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/gnfr_a.jpg" data-b="images/cmp/gnfr_b.jpg" data-la="Input" data-lb="Ours">
             <img loading="lazy" src="images/gnfr_teaser.jpg" alt="GN-FR teaser: flare-corrupted input versus GN-FR output (paper real-data qualitative figure)">
             <video muted autoplay loop playsinline>
               <source src="images/gnfr_teaser.mp4" type="video/mp4">
@@ -326,7 +326,7 @@
         </li>
         <!-- Underwater Color Restoration -->
         <li class="pub">
-          <div class="teaser">
+          <div class="teaser" data-a="images/cmp/underwater_a.jpg" data-b="images/cmp/underwater_b.jpg" data-la="Input" data-lb="Ours">
             <img src="images/underwater_teaser.jpg" alt="Underwater teaser: input versus color-restored image" loading="lazy">
             <video muted autoplay loop playsinline preload="metadata">
               <source src="images/underwater_teaser.mp4" type="video/mp4">
@@ -416,12 +416,115 @@
         // Play teaser clips only while they are on screen.
         var vio = new IntersectionObserver(function (es) {
           es.forEach(function (e) {
-            if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+            if (e.isIntersecting && !e.target.parentNode.classList.contains('is-cmp')) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
             else e.target.pause();
           });
         }, { rootMargin: '200px 0px' });
         videos.forEach(function (v) { vio.observe(v); });
       }
+
+      // Draggable Input | Ours divider over the teaser clip, on hover, focus or touch.
+      [].forEach.call(document.querySelectorAll('.teaser[data-a]'), function (t) {
+        var d = t.dataset, video = t.querySelector('video');
+        var title = t.parentNode.querySelector('.pub-title').textContent.trim();
+        function el(tag, cls, txt) { var n = document.createElement(tag); n.className = cls; if (txt) n.textContent = txt; return n; }
+        var cmp = el('div', 'cmp'), sa = el('div', 'cmp-side cmp-side-a'), sb = el('div', 'cmp-side cmp-side-b');
+        var ia = el('img', ''), ib = el('img', ''), la = el('span', 'cmp-label', d.la), lb = el('span', 'cmp-label', d.lb);
+        var line = el('span', 'cmp-line');
+        if (d.lb.length > 12) lb.className += ' cmp-label-long';
+        ia.alt = ib.alt = ''; ia.draggable = ib.draggable = false;
+        sa.appendChild(ia); sa.appendChild(la); sb.appendChild(ib); sb.appendChild(lb);
+        line.appendChild(el('span', 'cmp-knob'));
+        sa.setAttribute('aria-hidden', 'true'); sb.setAttribute('aria-hidden', 'true');
+        cmp.appendChild(sb); cmp.appendChild(sa); cmp.appendChild(line);
+        cmp.tabIndex = 0;
+        cmp.setAttribute('role', 'slider');
+        cmp.setAttribute('aria-label', 'Compare ' + d.la + ' (left) and ' + d.lb + ' (right): ' + title);
+        cmp.setAttribute('aria-valuemin', '0');
+        cmp.setAttribute('aria-valuemax', '100');
+        t.appendChild(cmp);
+
+        var pos = 50, ready = false, loading = false, want = {}, timer = 0, drag = null;
+        function set(v) {
+          pos = Math.max(0, Math.min(100, v));
+          cmp.style.setProperty('--pos', pos + '%');
+          cmp.setAttribute('aria-valuenow', Math.round(pos));
+          cmp.setAttribute('aria-valuetext', Math.round(pos) + '% ' + d.la + ', ' + Math.round(100 - pos) + '% ' + d.lb);
+          var w = cmp.clientWidth, x = w * pos / 100;
+          cmp.classList.toggle('hide-a', x < la.offsetLeft + la.offsetWidth + 4);
+          cmp.classList.toggle('hide-b', x > lb.offsetLeft - 4);
+        }
+        function load() {
+          if (loading) return;
+          loading = true;
+          var n = 2;
+          ia.onload = ib.onload = function () { if (--n === 0) { ready = true; set(pos); update(); } };
+          ia.src = d.a; ib.src = d.b;
+        }
+        function update() {
+          var on = !!(ready && (reduce || want.hover || want.focus || want.drag || want.touch));
+          if (on === t.classList.contains('is-cmp')) return;
+          t.classList.toggle('is-cmp', on);
+          if (on) set(pos);
+          if (!video) return;
+          if (on) video.pause();
+          else if (!reduce && t.getBoundingClientRect().bottom > 0 && t.getBoundingClientRect().top < innerHeight) {
+            var p = video.play(); if (p && p.catch) p.catch(function () {});
+          }
+        }
+        function hold(k, on, delay) {
+          clearTimeout(timer);
+          if (on) { want[k] = true; load(); update(); }
+          else timer = setTimeout(function () { want[k] = false; update(); }, delay);
+        }
+        function fromEvent(e) { var r = cmp.getBoundingClientRect(); if (r.width) set((e.clientX - r.left) / r.width * 100); }
+
+        cmp.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hold('hover', true); });
+        cmp.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hold('hover', false, 700); });
+        cmp.addEventListener('pointerdown', function (e) {
+          if (e.pointerType === 'mouse' && e.button !== 0) return;
+          e.preventDefault(); // no text selection and no focus ring from a click
+          drag = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: e.pointerType === 'mouse' };
+          if (drag.moved) { hold('drag', true); fromEvent(e); }
+          try { cmp.setPointerCapture(e.pointerId); } catch (err) {}
+        });
+        cmp.addEventListener('pointermove', function (e) {
+          if (!drag || drag.id !== e.pointerId) return;
+          if (!drag.moved && Math.abs(e.clientY - drag.y) > 8) drag.vert = true;
+          if (drag.vert || (!drag.moved && Math.abs(e.clientX - drag.x) < 4)) return;
+          if (!drag.moved) { drag.moved = true; hold('touch', true); }
+          fromEvent(e);
+        });
+        function end(e) {
+          if (!drag || drag.id !== e.pointerId) return;
+          var touch = e.pointerType !== 'mouse';
+          if (e.type === 'pointerup' && touch && !drag.moved && !drag.vert) { hold('touch', true); fromEvent(e); } // a tap
+          drag = null;
+          want.drag = false;
+          if (touch) { if (want.touch) hold('touch', false, 2500); } else update();
+        }
+        cmp.addEventListener('pointerup', end);
+        cmp.addEventListener('pointercancel', end); // touch turned into a page scroll
+        cmp.addEventListener('focus', function () { if (cmp.matches(':focus-visible')) hold('focus', true); });
+        cmp.addEventListener('blur', function () { hold('focus', false, 700); });
+        cmp.addEventListener('keydown', function (e) {
+          var k = e.key, step = e.shiftKey ? 10 : 5;
+          var v = k === 'ArrowLeft' || k === 'ArrowDown' ? pos - step : k === 'ArrowRight' || k === 'ArrowUp' ? pos + step :
+            k === 'PageDown' ? pos - 20 : k === 'PageUp' ? pos + 20 : k === 'Home' ? 0 : k === 'End' ? 100 : null;
+          if (v === null) return;
+          e.preventDefault();
+          hold('focus', true);
+          set(v);
+        });
+        set(50);
+        if (reduce) load();
+        else if ('IntersectionObserver' in window) {
+          var lio = new IntersectionObserver(function (es) {
+            if (es[0].isIntersecting) { load(); lio.disconnect(); }
+          }, { rootMargin: '300px 0px' });
+          lio.observe(t);
+        }
+      });
       // Mark the section in view in the navigation.
       if (!('IntersectionObserver' in window)) return;
       var nav = document.querySelector('.top-nav');

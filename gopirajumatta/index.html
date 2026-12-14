@@ -1,479 +1,448 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="UTF-8">
   <title>Gopi Raju Matta | Computer Vision Researcher</title>
   <meta name="author" content="Gopi Raju Matta">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;display=swap">
   <link rel="stylesheet" type="text/css" href="stylesheet.css">
 </head>
 
 <body>
 
-  <div class="main-container">
+  <a class="skip-link" href="#about">Skip to content</a>
 
-    <!-- Minimalist Top Navigation -->
-    <nav class="top-nav">
-      <a href="#about">About</a>
-      <a href="#news">News</a>
-      <a href="#pubs">Publications</a>
-      <a href="#awards">Awards</a>
-      <a href="#demos">Demos</a>
-      <a href="#service">Service</a>
-      <a href="#talks">Talks</a>
-      <a href="#teaching">Teaching</a>
-    </nav>
+  <!-- Sticky navigation -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#about">Gopi Raju Matta</a>
+      <nav class="top-nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#pubs">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#demos">Demos</a>
+        <a href="#service">Service</a>
+        <a href="#talks">Talks</a>
+        <a href="#teaching">Teaching</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Bio Section -->
-    <table class="bio-table" id="about">
-      <tbody>
-        <tr>
-          <td class="bio-text">
-            <!-- Name centered over the justified bio paragraphs -->
-            <h1 class="name-title">Gopi Raju Matta</h1>
-            <p>
-              I am a Postdoctoral Researcher at the <a href="https://smart.iitm.ac.in/">FedEx SMART Center</a>, <a href="https://www.iitm.ac.in/">IIT Madras</a>, since October 2026, working with <a href="https://home.iitm.ac.in/babji.srinivasan/">Prof. Babji Srinivasan</a> and <a href="https://www.linkedin.com/in/ramji-srinivasan-813b269/">Dr. Ramji Srinivasan</a> at the intersection of computer vision, 3D perception, and artificial intelligence. I received my Ph.D. in Electrical Engineering from IIT Madras in 2026, in the Computational Imaging Lab of <a href="https://www.ee.iitm.ac.in/kmitra/">Prof. Kaushik Mitra</a>, with a thesis on <strong>Resilient Radiance Fields</strong>: robust 3D scene reconstruction under severe optical and temporal degradations. Before that, I received my B.Tech. in Electronics and Communication Engineering from RGUKT IIIT Nuzvid in 2015, and my M.Tech. from IIEST Shibpur in 2017.
-            </p>
-            <p>
-              My broader interests span computer vision, computational imaging, 3D scene understanding, and neural rendering. I build <strong>3D Gaussian Splatting (3DGS)</strong> and <strong>Neural Radiance Field (NeRF)</strong> methods that recover sharp, consistent 3D scenes from badly degraded captures: extreme motion blur from camera shake, event streams, sparse unposed thermal images, and binary single-photon measurements. I also work on removing lens and windshield flare, restoring color in underwater images, and fast, deterministic feature matching on the GPU.
-            </p>
-            <div class="bio-links">
-              <a href="mailto:mattagopiraju@gmail.com">Email</a> &nbsp;/&nbsp;
-              <a href="data/GopiRajuMatta.pdf">CV</a> &nbsp;/&nbsp;
-              <a href="data/GopiRajuMatta-Bio.txt">Bio</a> &nbsp;/&nbsp;
-              <a href="https://scholar.google.com/citations?user=5_XnFzgAAAAJ&hl=en">Scholar</a> &nbsp;/&nbsp;
-              <a href="https://github.com/GopiRajuMatta">GitHub</a> &nbsp;/&nbsp;
-              <a href="https://www.linkedin.com/in/gopi-raju-matta-1b5347105">LinkedIn</a>
-            </div>
-          </td>
-          <td class="bio-photo-cell" style="width: 250px; text-align: right;">
-            <img class="profile-photo" alt="Gopi Raju Matta photo" src="images/Degree_Certificate_Photo.png">
-          </td>
-        </tr>
-      </tbody>
-    </table>
+  <main class="wrap">
 
-    <!-- News Section -->
-    <h2 id="news">News</h2>
-    <ul class="clean-list">
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Oct 2026]</span>
-        <span>Joined the <a href="https://smart.iitm.ac.in/"><strong>FedEx SMART Center</strong></a>, IIT Madras, as a Postdoctoral Researcher, working with <a href="https://home.iitm.ac.in/babji.srinivasan/">Prof. Babji Srinivasan</a> and <a href="https://www.linkedin.com/in/ramji-srinivasan-813b269/">Dr. Ramji Srinivasan</a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Aug 2026]</span>
-        <span><strong>ThermalSplat</strong> accepted to <a href="https://arxiv.org/abs/2611.15435"><strong>WACV 2027</strong></a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Jul 2026]</span>
-        <span>Officially awarded my Ph.D. degree at the IIT Madras convocation!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Jul 2026]</span>
-        <span>Awarded the <strong>ECCV 2026 Travel Grant</strong> (€2,000) and a full conference registration waiver!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Jul 2026]</span>
-        <span>Successfully defended my Ph.D. thesis on <strong>Resilient Radiance Fields</strong>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Jun 2026]</span>
-        <span><strong>PRISM3D</strong> accepted to <a href="https://gopirajumatta.github.io/PRISM3D/"><strong>ECCV 2026</strong></a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Oct 2025]</span>
-        <span>Nighttime Flare Removal paper accepted to <a href="https://doi.org/10.1145/3774521.3774557"><strong>ICVGIP 2025</strong></a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Jul 2025]</span>
-        <span><strong>FlareGS</strong> accepted to <a href="https://saisriteja.github.io/Flare4DGS"><strong>ICCVW 2025</strong></a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[May 2025]</span>
-        <span><strong>SPC to 3D</strong> accepted to <a href="https://arxiv.org/abs/2506.06890"><strong>ICIP 2025</strong></a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Dec 2024]</span>
-        <span><strong>BeSplat</strong> accepted to <a href="https://gopirajumatta.github.io/BeSplat/"><strong>WACVW 2025</strong></a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Jul 2024]</span>
-        <span><strong>GN-FR</strong> accepted to <a href="https://bmvc2024.org/proceedings/659/"><strong>BMVC 2024</strong></a>!</span>
-      </li>
-      <li>
-        <span class="bullet" style="color: #64748b; font-size: 13.5px; font-weight: 600; min-width: 110px;">[Oct 2022]</span>
-        <span>Underwater Dataset & Color Restoration paper accepted to <a href="https://doi.org/10.1145/3571600.3571630"><strong>ICVGIP 2022</strong></a>.</span>
-      </li>
-    </ul>
+    <!-- Intro -->
+    <section class="hero" id="about" aria-labelledby="name">
+      <div class="hero-photo">
+        <img alt="Gopi Raju Matta photo" src="images/profile_640.jpg" width="640" height="585">
+      </div>
+      <div class="hero-text">
+        <h1 id="name">Gopi Raju Matta</h1>
+        <p class="role">Postdoctoral Researcher, FedEx SMART Center, IIT Madras</p>
+        <ul class="chips" aria-label="Contact and profiles">
+          <li><a class="chip chip-primary" href="mailto:mattagopiraju@gmail.com">Email</a></li>
+          <li><a class="chip" href="data/GopiRajuMatta.pdf">CV</a></li>
+          <li><a class="chip" href="data/GopiRajuMatta-Bio.txt">Bio</a></li>
+          <li><a class="chip chip-ext" href="https://scholar.google.com/citations?user=5_XnFzgAAAAJ&hl=en">Scholar</a></li>
+          <li><a class="chip chip-ext" href="https://github.com/GopiRajuMatta">GitHub</a></li>
+          <li><a class="chip chip-ext" href="https://www.linkedin.com/in/gopi-raju-matta-1b5347105">LinkedIn</a></li>
+        </ul>
+        <div class="bio">
+          <p>
+            I am a Postdoctoral Researcher at the <a href="https://smart.iitm.ac.in/">FedEx SMART Center</a>, <a href="https://www.iitm.ac.in/">IIT Madras</a>, since October 2026, working with <a href="https://home.iitm.ac.in/babji.srinivasan/">Prof. Babji Srinivasan</a> and <a href="https://www.linkedin.com/in/ramji-srinivasan-813b269/">Dr. Ramji Srinivasan</a> at the intersection of computer vision, 3D perception, and artificial intelligence. I received my Ph.D. in Electrical Engineering from IIT Madras in 2026, in the Computational Imaging Lab of <a href="https://www.ee.iitm.ac.in/kmitra/">Prof. Kaushik Mitra</a>, with a thesis on <strong>Resilient Radiance Fields</strong>: robust 3D scene reconstruction under severe optical and temporal degradations. Before that, I received my B.Tech. in Electronics and Communication Engineering from RGUKT IIIT Nuzvid in 2015, and my M.Tech. from IIEST Shibpur in 2017.
+          </p>
+          <p>
+            My broader interests span computer vision, computational imaging, 3D scene understanding, and neural rendering. I build <strong>3D Gaussian Splatting (3DGS)</strong> and <strong>Neural Radiance Field (NeRF)</strong> methods that recover sharp, consistent 3D scenes from badly degraded captures: extreme motion blur from camera shake, event streams, sparse unposed thermal images, and binary single-photon measurements. I also work on removing lens and windshield flare, restoring color in underwater images, and fast, deterministic feature matching on the GPU.
+          </p>
+        </div>
+      </div>
+    </section>
 
-    <!-- Publications Section -->
-    <h2 id="pubs">Publications</h2>
+    <!-- News -->
+    <section class="block" id="news" aria-labelledby="news-h">
+      <h2 id="news-h">News</h2>
+      <div class="news">
+        <ul class="timeline">
+          <li class="news-item">
+            <time datetime="2026-10">Oct 2026</time>
+            <span>Joined the <a href="https://smart.iitm.ac.in/"><strong>FedEx SMART Center</strong></a>, IIT Madras, as a Postdoctoral Researcher, working with <a href="https://home.iitm.ac.in/babji.srinivasan/">Prof. Babji Srinivasan</a> and <a href="https://www.linkedin.com/in/ramji-srinivasan-813b269/">Dr. Ramji Srinivasan</a>!</span>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-08">Aug 2026</time>
+            <span><strong>ThermalSplat</strong> accepted to <a href="https://arxiv.org/abs/2611.15435"><strong>WACV 2027</strong></a>!</span>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-07">Jul 2026</time>
+            <span>Officially awarded my Ph.D. degree at the IIT Madras convocation!</span>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-07">Jul 2026</time>
+            <span>Awarded the <strong>ECCV 2026 Travel Grant</strong> (€2,000) and a full conference registration waiver!</span>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-07">Jul 2026</time>
+            <span>Successfully defended my Ph.D. thesis on <strong>Resilient Radiance Fields</strong>!</span>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-06">Jun 2026</time>
+            <span><strong>PRISM3D</strong> accepted to <a href="https://gopirajumatta.github.io/PRISM3D/"><strong>ECCV 2026</strong></a>!</span>
+          </li>
+        </ul>
+        <details class="news-more">
+          <summary>Earlier news, 2022–2025</summary>
+          <ul class="timeline">
+            <li class="news-item">
+              <time datetime="2025-10">Oct 2025</time>
+              <span>Nighttime Flare Removal paper accepted to <a href="https://doi.org/10.1145/3774521.3774557"><strong>ICVGIP 2025</strong></a>!</span>
+            </li>
+            <li class="news-item">
+              <time datetime="2025-07">Jul 2025</time>
+              <span><strong>FlareGS</strong> accepted to <a href="https://saisriteja.github.io/Flare4DGS"><strong>ICCVW 2025</strong></a>!</span>
+            </li>
+            <li class="news-item">
+              <time datetime="2025-05">May 2025</time>
+              <span><strong>SPC to 3D</strong> accepted to <a href="https://arxiv.org/abs/2506.06890"><strong>ICIP 2025</strong></a>!</span>
+            </li>
+            <li class="news-item">
+              <time datetime="2024-12">Dec 2024</time>
+              <span><strong>BeSplat</strong> accepted to <a href="https://gopirajumatta.github.io/BeSplat/"><strong>WACVW 2025</strong></a>!</span>
+            </li>
+            <li class="news-item">
+              <time datetime="2024-07">Jul 2024</time>
+              <span><strong>GN-FR</strong> accepted to <a href="https://bmvc2024.org/proceedings/659/"><strong>BMVC 2024</strong></a>!</span>
+            </li>
+            <li class="news-item">
+              <time datetime="2022-10">Oct 2022</time>
+              <span>Underwater Dataset & Color Restoration paper accepted to <a href="https://doi.org/10.1145/3571600.3571630"><strong>ICVGIP 2022</strong></a>.</span>
+            </li>
+          </ul>
+        </details>
+      </div>
+    </section>
 
-    <table class="pub-table">
-      <tbody>
-
+    <!-- Publications -->
+    <section class="block block-wide" id="pubs" aria-labelledby="pubs-h">
+      <h2 id="pubs-h">Publications</h2>
+      <ul class="pubs">
         <!-- ThermalSplat -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img src="images/thermalsplat_teaser.jpg" alt="ThermalSplat teaser: PhysIR versus ThermalSplat novel view" loading="lazy">
-              <video muted autoplay loop playsinline preload="metadata">
-                <source src="images/thermalsplat_teaser.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://arxiv.org/abs/2611.15435">ThermalSplat: Generalizable Pose-Free Gaussian Splatting for Sparse-View Thermal 3D Reconstruction</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img src="images/thermalsplat_teaser.jpg" alt="ThermalSplat teaser: PhysIR versus ThermalSplat novel view" loading="lazy">
+            <video muted autoplay loop playsinline preload="metadata">
+              <source src="images/thermalsplat_teaser.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">WACV 2027</span></p>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.15435">ThermalSplat: Generalizable Pose-Free Gaussian Splatting for Sparse-View Thermal 3D Reconstruction</a></h3>
+            <p class="pub-authors">
               Prasanna S,
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://www.linkedin.com/in/divya-madhuri-4641b7132">Divya Madhuri Vemunuri</a>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">WACV 2027</span>
-              <span class="pub-links">
-                <a href="https://prasanna030.github.io/ThermalSplat/">project page</a> /
-                <a href="https://arxiv.org/abs/2611.15435">arXiv</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">A generalizable, feed-forward Gaussian Splatting framework that reconstructs 3D scenes from sparse thermal images without known camera poses, RGB guidance, or per-scene training.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://prasanna030.github.io/ThermalSplat/">project page</a></li>
+              <li><a href="https://arxiv.org/abs/2611.15435">arXiv</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- Paper 1: PRISM3D -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img loading="lazy" src="images/combined_image.jpg" alt="PRISM3D teaser">
-              <video muted autoplay loop playsinline>
-                <source src="images/GeMS_combined_websafe.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://gopirajumatta.github.io/PRISM3D/">PRISM3D: Probabilistic Refinement and Robust Initialization for Physically Consistent Scene Modeling under Extreme Motion Blur</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img loading="lazy" src="images/combined_image.jpg" alt="PRISM3D teaser">
+            <video muted autoplay loop playsinline>
+              <source src="images/GeMS_combined_websafe.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue venue-highlight">ECCV 2026</span></p>
+            <h3 class="pub-title"><a href="https://gopirajumatta.github.io/PRISM3D/">PRISM3D: Probabilistic Refinement and Robust Initialization for Physically Consistent Scene Modeling under Extreme Motion Blur</a></h3>
+            <p class="pub-authors">
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://www.linkedin.com/in/reddypalli-trisha">Trisha Reddypalli</a>,
               <a href="https://www.linkedin.com/in/divya-madhuri-4641b7132">Divya Madhuri Vemunuri</a>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge" style="background: #ecfdf5; color: #047857; border-color: #a7f3d0;">ECCV 2026</span>
-              <span class="pub-links">
-                <a href="https://gopirajumatta.github.io/PRISM3D/">project page</a> /
-                <a href="https://doi.org/10.1007/978-3-032-37211-6_10">paper</a> /
-                <a href="https://arxiv.org/abs/2607.03855">arXiv</a> /
-                <a href="https://github.com/GopiRajuMatta/PRISM3D">code</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">An explicit 3D Gaussian Splatting framework utilizing deep dense tracking and probabilistic MCMC optimization to recover global scene topology and continuous Bézier trajectories under extreme motion blur.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://gopirajumatta.github.io/PRISM3D/">project page</a></li>
+              <li><a href="https://doi.org/10.1007/978-3-032-37211-6_10">paper</a></li>
+              <li><a href="https://arxiv.org/abs/2607.03855">arXiv</a></li>
+              <li><a href="https://github.com/GopiRajuMatta/PRISM3D">code</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- PySIFT -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img src="images/pysift_teaser.jpg" alt="PySIFT banner" loading="lazy">
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://arxiv.org/abs/2605.17869">PySIFT: GPU-Resident Deterministic SIFT for Deep Learning Vision Pipelines</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img src="images/pysift_teaser.jpg" alt="PySIFT banner" loading="lazy">
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">arXiv 2026</span></p>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2605.17869">PySIFT: GPU-Resident Deterministic SIFT for Deep Learning Vision Pipelines</a></h3>
+            <p class="pub-authors">
               Sivakumar K. S.,
               Mohammad Daniyalur Rahman,
               <span class="author-me">Gopi Raju Matta</span>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">arXiv 2026</span>
-              <span class="pub-links">
-                <a href="https://sivaiitm.github.io/PySIFT/">project page</a> /
-                <a href="https://arxiv.org/abs/2605.17869">arXiv</a> /
-                <a href="https://github.com/SivaIITM/PySIFT">code</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">A fully GPU-resident, bitwise-deterministic SIFT with zero-copy handoff to deep learning frameworks, showing that classical SIFT composed with learned matching outperforms learned descriptor replacements.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://sivaiitm.github.io/PySIFT/">project page</a></li>
+              <li><a href="https://arxiv.org/abs/2605.17869">arXiv</a></li>
+              <li><a href="https://github.com/SivaIITM/PySIFT">code</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- Nighttime Flare Removal -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img src="images/nightflare_teaser.jpg" alt="Nighttime flare removal teaser: flare-corrupted input versus DEFRNet V3 output (paper Fig. 6)" loading="lazy">
-              <video muted autoplay loop playsinline preload="metadata">
-                <source src="images/nightflare_teaser.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://doi.org/10.1145/3774521.3774557">A Hybrid Dataset and Depth-Guided Transformer for Nighttime Flare Removal</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img src="images/nightflare_teaser.jpg" alt="Nighttime flare removal teaser: flare-corrupted input versus DEFRNet V3 output (paper Fig. 6)" loading="lazy">
+            <video muted autoplay loop playsinline preload="metadata">
+              <source src="images/nightflare_teaser.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">ICVGIP 2025</span></p>
+            <h3 class="pub-title"><a href="https://doi.org/10.1145/3774521.3774557">A Hybrid Dataset and Depth-Guided Transformer for Nighttime Flare Removal</a></h3>
+            <p class="pub-authors">
               Advait Amit Kisar,
               Sumeet Shekhar,
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">ICVGIP 2025</span>
-              <span class="pub-links">
-                <a href="https://doi.org/10.1145/3774521.3774557">paper</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">A hybrid flare dataset and a depth-guided transformer for removing lens flare from nighttime images.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://doi.org/10.1145/3774521.3774557">paper</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- FlareGS -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img src="images/flaregs_teaser.jpg" alt="FlareGS teaser: flare-corrupted input versus restored video" loading="lazy">
-              <video muted autoplay loop playsinline preload="metadata">
-                <source src="images/flaregs_teaser.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://saisriteja.github.io/Flare4DGS">FlareGS: 4D Flare Removal using Gaussian Splatting for Urban Scenes</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img src="images/flaregs_teaser.jpg" alt="FlareGS teaser: flare-corrupted input versus restored video" loading="lazy">
+            <video muted autoplay loop playsinline preload="metadata">
+              <source src="images/flaregs_teaser.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">ICCV Workshop 2025</span></p>
+            <h3 class="pub-title"><a href="https://saisriteja.github.io/Flare4DGS">FlareGS: 4D Flare Removal using Gaussian Splatting for Urban Scenes</a></h3>
+            <p class="pub-authors">
               Mayank Chandak,
               Sai Sri Teja Kuppa,
               Rahul,
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://vinayak-vg.github.io/">Vinayak Gupta</a>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">ICCV Workshop 2025</span>
-              <span class="pub-links">
-                <a href="https://saisriteja.github.io/Flare4DGS">project page</a> /
-                <a href="https://openaccess.thecvf.com/content/ICCV2025W/2COOOL/html/Chandak_FlareGS_4D_Flare_Removal_using_Gaussian_Splatting_for_Urban_Scenes_ICCVW_2025_paper.html">paper</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">Removal of reflective windshield flares in driving videos using a physics-informed synthetic dataset, a depth-guided Uformer, and multi-view consistency through Gaussian Splatting.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://saisriteja.github.io/Flare4DGS">project page</a></li>
+              <li><a href="https://openaccess.thecvf.com/content/ICCV2025W/2COOOL/html/Chandak_FlareGS_4D_Flare_Removal_using_Gaussian_Splatting_for_Urban_Scenes_ICCVW_2025_paper.html">paper</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- SPC to 3D -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img src="images/spc3d_teaser.jpg" alt="SPC to 3D teaser: binary SPC input versus rendered view" loading="lazy">
-              <video muted autoplay loop playsinline preload="metadata">
-                <source src="images/spc3d_teaser.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://arxiv.org/abs/2506.06890">SPC to 3D: Novel View Synthesis from Binary SPC via I2I translation</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img src="images/spc3d_teaser.jpg" alt="SPC to 3D teaser: binary SPC input versus rendered view" loading="lazy">
+            <video muted autoplay loop playsinline preload="metadata">
+              <source src="images/spc3d_teaser.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">ICIP 2025</span></p>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2506.06890">SPC to 3D: Novel View Synthesis from Binary SPC via I2I translation</a></h3>
+            <p class="pub-authors">
               <a href="https://www.linkedin.com/in/sumit-sharma-0b78a1166/">Sumit Sharma</a>,
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">ICIP 2025</span>
-              <span class="pub-links">
-                <a href="https://sumit171993.github.io/SPC-TO-3D/">project page</a> /
-                <a href="https://doi.org/10.1109/ICIP55913.2025.11084316">paper</a> /
-                <a href="https://arxiv.org/abs/2506.06890">arXiv</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">A two-stage framework that translates binary single-photon camera images into RGB with a generative image-to-image network, then reconstructs colorized novel views with NeRF or 3D Gaussian Splatting.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://sumit171993.github.io/SPC-TO-3D/">project page</a></li>
+              <li><a href="https://doi.org/10.1109/ICIP55913.2025.11084316">paper</a></li>
+              <li><a href="https://arxiv.org/abs/2506.06890">arXiv</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- Paper 2: BeSplat -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img loading="lazy" src="images/tanabata.png" alt="BeSplat teaser">
-              <video muted autoplay loop playsinline>
-                <source src="images/tanabata.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://gopirajumatta.github.io/BeSplat/">Gaussian Splatting from a Single Blurry Image and Event Stream</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img loading="lazy" src="images/tanabata.png" alt="BeSplat teaser">
+            <video muted autoplay loop playsinline>
+              <source src="images/tanabata.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">WACV Workshop 2025</span></p>
+            <h3 class="pub-title"><a href="https://gopirajumatta.github.io/BeSplat/">Gaussian Splatting from a Single Blurry Image and Event Stream</a></h3>
+            <p class="pub-authors">
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://www.linkedin.com/in/reddypalli-trisha">Reddypalli Trisha</a>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">WACV Workshop 2025</span>
-              <span class="pub-links">
-                <a href="https://gopirajumatta.github.io/BeSplat/">project page</a> /
-                <a href="https://openaccess.thecvf.com/content/WACV2025W/EVGEN/html/Matta_BeSplat_Gaussian_Splatting_from_a_Single_Blurry_Image_and_Event_WACVW_2025_paper.html">paper</a> /
-                <a href="https://arxiv.org/abs/2412.19370">arXiv</a> /
-                <a href="https://github.com/GopiRajuMatta/BeSplat">code</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">Sharp 3D scene reconstruction using a single motion-blurred image and high-temporal-resolution event streams via 3D Gaussian Splatting.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://gopirajumatta.github.io/BeSplat/">project page</a></li>
+              <li><a href="https://openaccess.thecvf.com/content/WACV2025W/EVGEN/html/Matta_BeSplat_Gaussian_Splatting_from_a_Single_Blurry_Image_and_Event_WACVW_2025_paper.html">paper</a></li>
+              <li><a href="https://arxiv.org/abs/2412.19370">arXiv</a></li>
+              <li><a href="https://github.com/GopiRajuMatta/BeSplat">code</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- Paper 3: GN-FR -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img loading="lazy" src="images/flare_removal.png" alt="GN-FR teaser">
-              <video muted autoplay loop playsinline>
-                <source src="images/flare_teaser.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://bmvc2024.org/proceedings/659/">GN-FR: Generalizable Neural Radiance Fields for Flare Removal</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img loading="lazy" src="images/flare_removal.png" alt="GN-FR teaser">
+            <video muted autoplay loop playsinline>
+              <source src="images/flare_teaser.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">BMVC 2024</span></p>
+            <h3 class="pub-title"><a href="https://bmvc2024.org/proceedings/659/">GN-FR: Generalizable Neural Radiance Fields for Flare Removal</a></h3>
+            <p class="pub-authors">
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://www.linkedin.com/in/rahul-sakya-92487b175">Rahul Siddartha</a>,
               <a href="https://girish445ai.github.io/">Rongali Simhachala Venkata Girish</a>,
               <a href="https://www.linkedin.com/in/sumit-sharma-0b78a1166/">Sumit Sharma</a>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">BMVC 2024</span>
-              <span class="pub-links">
-                <a href="https://bmvc2024.org/proceedings/659/">paper</a> /
-                <a href="https://arxiv.org/abs/2412.08200">arXiv</a> /
-                <a href="https://bmva-archive.org.uk/bmvc/2024/papers/Paper_659/video.mp4">video</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">Multi-view optical flare removal using generalizable NeRFs with unsupervised flare-occupancy masking and view-guided ray sampling.</p>
-          </td>
-        </tr>
-
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://bmvc2024.org/proceedings/659/">paper</a></li>
+              <li><a href="https://arxiv.org/abs/2412.08200">arXiv</a></li>
+              <li><a href="https://bmva-archive.org.uk/bmvc/2024/papers/Paper_659/video.mp4">video</a></li>
+            </ul>
+          </div>
+        </li>
         <!-- Underwater Color Restoration -->
-        <tr class="pub-row">
-          <td class="pub-teaser-cell">
-            <div class="teaser-box">
-              <img src="images/underwater_teaser.jpg" alt="Underwater teaser: input versus color-restored image" loading="lazy">
-              <video muted autoplay loop playsinline preload="metadata">
-                <source src="images/underwater_teaser.mp4" type="video/mp4">
-              </video>
-            </div>
-          </td>
-          <td class="pub-info-cell">
-            <a class="papertitle" href="https://doi.org/10.1145/3571600.3571630">Towards Realistic Underwater Dataset Generation and Color Restoration</a>
-            <div class="pub-authors">
+        <li class="pub">
+          <div class="teaser">
+            <img src="images/underwater_teaser.jpg" alt="Underwater teaser: input versus color-restored image" loading="lazy">
+            <video muted autoplay loop playsinline preload="metadata">
+              <source src="images/underwater_teaser.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="pub-body">
+            <p class="pub-venue"><span class="venue">ICVGIP 2022</span></p>
+            <h3 class="pub-title"><a href="https://doi.org/10.1145/3571600.3571630">Towards Realistic Underwater Dataset Generation and Color Restoration</a></h3>
+            <p class="pub-authors">
               Neham Jain,
               <span class="author-me">Gopi Raju Matta</span>,
               <a href="https://www.ee.iitm.ac.in/kmitra">Kaushik Mitra</a>
-            </div>
-            <div class="venue-wrapper">
-              <span class="pub-badge">ICVGIP 2022</span>
-              <span class="pub-links">
-                <a href="https://doi.org/10.1145/3571600.3571630">paper</a> /
-                <a href="https://arxiv.org/abs/2211.14821">arXiv</a> /
-                <a href="https://github.com/nehamjain10/TRUDGCR">code</a>
-              </span>
-            </div>
+            </p>
             <p class="pub-desc">Domain adaptation from synthetic to real underwater images via image-to-image translation to build a realistic training set, followed by a CNN for underwater color restoration.</p>
-          </td>
-        </tr>
+            <ul class="pub-links" aria-label="Links">
+              <li><a href="https://doi.org/10.1145/3571600.3571630">paper</a></li>
+              <li><a href="https://arxiv.org/abs/2211.14821">arXiv</a></li>
+              <li><a href="https://github.com/nehamjain10/TRUDGCR">code</a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-      </tbody>
-    </table>
+    <section class="block" id="awards" aria-labelledby="awards-h">
+      <h2 id="awards-h">Honors &amp; Awards</h2>
+      <ul class="entries">
+        <li>Awarded the <strong>ECCV 2026 Travel Grant</strong> (€2,000) and a full conference registration waiver.</li>
+        <li><strong>Core Researcher, ICSR Exploratory Research Grant</strong> (₹6.81 Lakhs INR) — Project on <em>"Wide Field-of-view and Dense 3D Reconstruction of Underwater Archeological Sites,"</em> selected from the top 30% of 95 proposals.</li>
+        <li>Selected for the competitive <strong>6-year integrated Gifted Rural Youth Program</strong> by the AP Government.</li>
+        <li><strong>First Rank</strong> in the ECE Section, B.Tech at RGUKT Nuzvid; <strong>Second Rank</strong> in M.Tech (ETCE) at IIEST Shibpur.</li>
+        <li>Qualified National Eligibility Test <strong>(JRF-NET 2014)</strong> and Graduate Aptitude Test in Engineering <strong>(GATE AIR 1352, ECE 2016)</strong>.</li>
+      </ul>
+    </section>
 
-    <!-- Honors & Awards Section -->
-    <h2 id="awards">Honors & Awards</h2>
-    <ul class="clean-list">
-      <li>
-        <span class="bullet">▪</span>
-        <span>Awarded the <strong>ECCV 2026 Travel Grant</strong> (€2,000) and a full conference registration waiver.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Core Researcher, ICSR Exploratory Research Grant</strong> (₹6.81 Lakhs INR) — Project on <em>"Wide Field-of-view and Dense 3D Reconstruction of Underwater Archeological Sites,"</em> selected from the top 30% of 95 proposals.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span>Selected for the competitive <strong>6-year integrated Gifted Rural Youth Program</strong> by the AP Government.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>First Rank</strong> in the ECE Section, B.Tech at RGUKT Nuzvid; <strong>Second Rank</strong> in M.Tech (ETCE) at IIEST Shibpur.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span>Qualified National Eligibility Test <strong>(JRF-NET 2014)</strong> and Graduate Aptitude Test in Engineering <strong>(GATE AIR 1352, ECE 2016)</strong>.</span>
-      </li>
-    </ul>
+    <section class="block" id="demos" aria-labelledby="demos-h">
+      <h2 id="demos-h">Industry Demos &amp; Invited Pitches</h2>
+      <ul class="entries">
+        <li><strong>Meta Reality Labs</strong> — Delivered interactive demonstration on <em>"Robust 3D Reconstruction under Severe Optical and Temporal Degradations"</em> directly to the Director of Product Management during partnership review at IIT Madras.</li>
+        <li><strong>Dolby Laboratories (Advanced Technology Group)</strong> — Presented real-time flare removal (FLAVORS) and blur-robust 3D reconstruction (PRISM3D) workflows directly to the Director of Sight Lab during ATG leadership visit at IIT Madras.</li>
+        <li><strong>Samsung R&D Institute India (SRI-B)</strong> — Delivered technical research pitch on <em>"Resilient Radiance Fields for Immersive XR Environments"</em> to Senior Director and Head of XR Interactions.</li>
+      </ul>
+    </section>
 
-    <!-- Industry Demos & Invited Pitches Section -->
-    <h2 id="demos">Industry Demos & Invited Pitches</h2>
-    <ul class="clean-list">
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Meta Reality Labs</strong> — Delivered interactive demonstration on <em>"Robust 3D Reconstruction under Severe Optical and Temporal Degradations"</em> directly to the Director of Product Management during partnership review at IIT Madras.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Dolby Laboratories (Advanced Technology Group)</strong> — Presented real-time flare removal (FLAVORS) and blur-robust 3D reconstruction (PRISM3D) workflows directly to the Director of Sight Lab during ATG leadership visit at IIT Madras.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Samsung R&D Institute India (SRI-B)</strong> — Delivered technical research pitch on <em>"Resilient Radiance Fields for Immersive XR Environments"</em> to Senior Director and Head of XR Interactions.</span>
-      </li>
-    </ul>
+    <section class="block" id="service" aria-labelledby="service-h">
+      <h2 id="service-h">Academic Service &amp; Peer Review</h2>
+      <ul class="entries">
+        <li><strong>Conference Reviewer:</strong> Indian Conference on Computer Vision, Graphics and Image Processing (<strong>ICVGIP</strong> 2023, 2024, 2025).</li>
+        <li><strong>Assisted Peer Review (Sub-Reviewer):</strong> Contributed to peer review for 15+ submissions across flagship AI and vision venues including <strong>CVPR, ICCV, ECCV, NeurIPS, WACV, AAAI, ICCP</strong>, and IEEE Transactions (IEEE TCI, IEEE OJSP).</li>
+      </ul>
+    </section>
 
-    <!-- Academic Service Section -->
-    <h2 id="service">Academic Service & Peer Review</h2>
-    <ul class="clean-list">
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Conference Reviewer:</strong> Indian Conference on Computer Vision, Graphics and Image Processing (<strong>ICVGIP</strong> 2023, 2024, 2025).</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Assisted Peer Review (Sub-Reviewer):</strong> Contributed to peer review for 15+ submissions across flagship AI and vision venues including <strong>CVPR, ICCV, ECCV, NeurIPS, WACV, AAAI, ICCP</strong>, and IEEE Transactions (IEEE TCI, IEEE OJSP).</span>
-      </li>
-    </ul>
+    <section class="block" id="talks" aria-labelledby="talks-h">
+      <h2 id="talks-h">Recorded Talks</h2>
+      <ul class="entries">
+        <li><a href="https://youtu.be/Riu7S8ZrRgE" target="_blank" rel="noopener">EE Research Scholars Symposium Talk</a> — Curated speaker presenting doctoral advances in NeRFs and 3DGS (IIT Madras, 2025).</li>
+        <li><a href="https://youtu.be/iM5Kr572lbI?si=7EdBpRZR_0B71nnJ" target="_blank" rel="noopener">HDR Tone Mapping Guest Lecture</a> — Invited lecture for Computational Photography curriculum (IIT Madras, 2024).</li>
+      </ul>
+    </section>
 
-    <!-- Recorded Talks Section -->
-    <h2 id="talks">Recorded Talks</h2>
-    <ul class="clean-list">
-      <li>
-        <span class="bullet">▪</span>
-        <span><a href="https://youtu.be/Riu7S8ZrRgE" target="_blank">EE Research Scholars Symposium Talk</a> — Curated speaker presenting doctoral advances in NeRFs and 3DGS (IIT Madras, 2025).</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><a href="https://youtu.be/iM5Kr572lbI?si=7EdBpRZR_0B71nnJ" target="_blank">HDR Tone Mapping Guest Lecture</a> — Invited lecture for Computational Photography curriculum (IIT Madras, 2024).</span>
-      </li>
-    </ul>
+    <section class="block" id="teaching" aria-labelledby="teaching-h">
+      <h2 id="teaching-h">Teaching &amp; Research Mentorship</h2>
+      <ul class="entries">
+        <li><strong>Research Mentorship (IIT Madras):</strong> Supervised and mentored 15+ students (M.Tech, B.Tech, Dual-Degree, and Research Interns) on computational imaging and 3D computer vision research projects.</li>
+        <li><strong>Lab & GPU Cluster Coordinator:</strong> Coordinated daily operational workflows, server configurations, and procurement logistics for high-performance <strong>NVIDIA RTX 6000 ADA</strong> GPU systems across a 30-member research lab.</li>
+        <li><strong>Lead Teaching Assistant:</strong> Directed course operations and guided deep learning vision projects for <em>Modern Computer Vision (EE5178)</em> and <em>Computational Photography</em>. Managed operational infrastructure for ~250 students and 20–30 TAs in core curricula.</li>
+        <li><strong>Faculty:</strong> Learning Room for CBSE X & XI Mathematics (2023–Present).</li>
+      </ul>
+    </section>
 
-    <!-- Teaching & Mentorship Section -->
-    <h2 id="teaching">Teaching & Research Mentorship</h2>
-    <ul class="clean-list">
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Research Mentorship (IIT Madras):</strong> Supervised and mentored 15+ students (M.Tech, B.Tech, Dual-Degree, and Research Interns) on computational imaging and 3D computer vision research projects.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Lab & GPU Cluster Coordinator:</strong> Coordinated daily operational workflows, server configurations, and procurement logistics for high-performance <strong>NVIDIA RTX 6000 ADA</strong> GPU systems across a 30-member research lab.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Lead Teaching Assistant:</strong> Directed course operations and guided deep learning vision projects for <em>Modern Computer Vision (EE5178)</em> and <em>Computational Photography</em>. Managed operational infrastructure for ~250 students and 20–30 TAs in core curricula.</span>
-      </li>
-      <li>
-        <span class="bullet">▪</span>
-        <span><strong>Faculty:</strong> Learning Room for CBSE X & XI Mathematics (2023–Present).</span>
-      </li>
-    </ul>
+  </main>
 
-    <!-- Footer -->
-    <div class="footer-text">
-      Design and source code adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Design and source code adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.</p>
     </div>
+  </footer>
 
-  </div>
+  <script>
+    // Progressive enhancement only: the page is complete without it.
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var videos = [].slice.call(document.querySelectorAll('.teaser video'));
+      if (reduce) {
+        videos.forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+      } else if ('IntersectionObserver' in window) {
+        // Play teaser clips only while they are on screen.
+        var vio = new IntersectionObserver(function (es) {
+          es.forEach(function (e) {
+            if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+            else e.target.pause();
+          });
+        }, { rootMargin: '200px 0px' });
+        videos.forEach(function (v) { vio.observe(v); });
+      }
+      // Mark the section in view in the navigation.
+      if (!('IntersectionObserver' in window)) return;
+      var nav = document.querySelector('.top-nav');
+      var links = {};
+      [].forEach.call(nav.querySelectorAll('a'), function (a) { links[a.getAttribute('href').slice(1)] = a; });
+      var current = null;
+      var sio = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          var a = links[e.target.id];
+          if (!a || a === current) return;
+          if (current) current.removeAttribute('aria-current');
+          a.setAttribute('aria-current', 'true');
+          current = a;
+          if (nav.scrollWidth > nav.clientWidth) {
+            nav.scrollTo({ left: a.offsetLeft - nav.offsetLeft - 16, behavior: reduce ? 'auto' : 'smooth' });
+          }
+        });
+      }, { rootMargin: '-35% 0px -60% 0px' });
+      [].forEach.call(document.querySelectorAll('main > section[id]'), function (s) { sio.observe(s); });
+    })();
+  </script>
 </body>
 </html>

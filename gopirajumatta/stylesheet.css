@@ -363,6 +363,8 @@ h1 {
   font-size: 16.5px;
   line-height: 1.7;
 }
+/* no one-word last lines in the reading text */
+.bio p { text-wrap: pretty; }
 
 /* ---------- Sections ---------- */
 .block {
@@ -487,6 +489,7 @@ h2::before {
 
 .teaser {
   position: relative;
+  align-self: center; /* centred against a taller text column; phones stack, so no effect there */
   aspect-ratio: 11 / 7;
   overflow: hidden;
   border-radius: 10px;
@@ -638,6 +641,7 @@ h2::before {
   font-size: 14.5px;
   line-height: 1.6;
   color: var(--text);
+  text-wrap: pretty;
 }
 
 .pub-links {
